@@ -1,4 +1,4 @@
-# Sobre M
+# Sobre Mim
 
 Desenvolvedor backend na BSAtech, com foco em Python e sistemas distribuídos. Sou estudante de Bacharelado em Sistemas de Informação (BSI) na UFRPE, com interesse em aprender e evoluir na área de desenvolvimento de software. Já participei de diversos projetos acadêmicos envolvendo análise de dados visuais e textuais, além do desenvolvimento de plataformas digitais. Gosto de explorar novas ferramentas, entender como a tecnologia pode resolver problemas e aplicar na prática o que aprendo.
 
